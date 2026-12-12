@@ -22,8 +22,15 @@ class Perceptron:
 
 
 X = np.array([[0,0],[0,1],[1,0],[1,1]])
-y = np.array([0,0,0,1])
+y_and = np.array([0,0,0,1])
+y_xor = np.array([0,1,1,0])
 
-p = Perceptron(0.1,10)
-p.fit(X,y)
+p = Perceptron(0.1,20)
+
+# AND
+p.fit(X,y_and)
+print(p.predict(X))
+
+# XOR
+p.fit(X,y_xor)
 print(p.predict(X))

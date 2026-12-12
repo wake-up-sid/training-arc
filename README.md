@@ -1,0 +1,1 @@
+Decision boundary for a single layer perceptron is the line w.x+b=0, but xor results are not linearly separable so the learning never converges. 
